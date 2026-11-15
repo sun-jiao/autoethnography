@@ -66,29 +66,30 @@
 
 #include "chapters/dialogue-with-the-world.typ"
 
-= An answer to the question: What is enlightenment?
-
-#include "chapters/what-is-enlightenment.typ"
-
 = I am the Dark Cloud!
 
 #include "chapters/dark-cloud.typ"
 
-#acknowledgement[
-  I am grateful to the Enlightenment and its thinkers. 
-  You illuminated the darkness with the light of reason. 
-  You constructed the independent, resilient, courageous, and fearless subject. 
-  I am sincerely grateful to the anonymous prisoner in Mauthausen concentration camp. 
-  You kept the immortal light of the Enlightenment. 
-  You proved how invincible and indestructible humanity can be, even in the most dehumanising situation.
-  I am extremely grateful to the little girl in red shoes for his courage in facing the bullies. 
-  Her small shield has become an impregnable shelter that protects them from any irrational violence.
-]
+= An answer to the question: What is enlightenment?
 
-#paragraph("Positionality statement")[
-  JS is a human being (_Homo sapiens_ #smallcaps[Linnaeus], 1758). 
-  They live on Earth in the Holocene. 
-  Their reason helps them understand the objective world and other human beings. 
-]
+#include "chapters/what-is-enlightenment.typ"
+
+
+// #acknowledgement[
+//   I am grateful to the Enlightenment and its thinkers. 
+//   You illuminated the darkness with the light of reason. 
+//   You constructed the independent, resilient, courageous, and fearless subject. 
+//   I am sincerely grateful to the anonymous prisoner in Mauthausen concentration camp. 
+//   You kept the immortal light of the Enlightenment. 
+//   You proved how invincible and indestructible humanity can be, even in the most dehumanising situation.
+//   I am extremely grateful to the little girl in red shoes for his courage in facing the bullies. 
+//   Her small shield has become an impregnable shelter that protects them from any irrational violence.
+// ]
+
+// #paragraph("Positionality statement")[
+//   JS is a human being (_Homo sapiens_ #smallcaps[Linnaeus], 1758). 
+//   They live on Earth in the Holocene. 
+//   Their reason helps them understand the objective world and other human beings. 
+// ]
 
 #bibliography("references.bib", style: "chicago-author-date", title: "References")
