@@ -1,7 +1,7 @@
 #import "lib.typ": *
 
 #show: cupst.with(
-  title: [Defending the Enlightenment: An Autobiographical Manifesto],
+  title: [In Defence of the Enlightenment: An Autobiographical Manifesto],
   
   authors: (
     (
@@ -25,7 +25,7 @@
   // Article settings
   manuscript: "Manifesto",  // article, rescience, data, software, editorial, proceedings, poster
   layout: "publish",     // preprint, publish
-  journal: "",  // journal name
+  journal: "Manifesto",  // journal name
   show-dates: false,
   show-copyright: false,
   show-keywords: true,
@@ -44,33 +44,37 @@
 
 #include "chapters/aeg-introduction.typ"
 
-= My Experience
+= The puzzle of identity
 
 #include "chapters/experience.typ"
 
-= My Gender Identity
+= A gendered brain, a predictive machine
 
 #include "chapters/my-gender-identity.typ"
 
-= Childhood Philosophy<sec:childhood-philosophy>
+= Vertigo
+
+#include "chapters/vertigo.typ"
+
+= The truth sets me free<sec:childhood-philosophy>
 
 #include "chapters/my-philosophy.typ"
 
 #include "chapters/hugo.typ"
 
-= Communicative Rationality
+= Communicative rationality
 
 #include "chapters/communicative-rationality.typ"
 
-= An Irrational World
+= An irrational world
 
 #include "chapters/dialogue-with-the-world.typ"
 
-= I am the Dark Cloud!
+= A standpoint against the standpoint epistemology
 
 #include "chapters/dark-cloud.typ"
 
-= An answer to the question: What is enlightenment?
+= An answer to the question: What is Enlightenment?
 
 #include "chapters/what-is-enlightenment.typ"
 

@@ -1,41 +1,45 @@
 #import "../lib.typ": *
 
-When exploring my childhood experience, I also recall a few small childhood memories, 
-one of which is that when I was very, very young, I believed that human traffickers did not exist; 
-they were just something my parents made up to scare me. 
-I believed that what I hadn't seen didn't exist. 
-I initially considered it a kind of naive materialism or positivism 
-before I was horrified to realise it was only one step away from subjective idealism.
+// When exploring my childhood experience, I also recall a few small childhood memories, 
+// one of which is that when I was very, very young, I believed that human traffickers did not exist; 
+// they were just something my parents made up to scare me. 
+// I believed that what I hadn't seen didn't exist. 
+// I initially considered it a kind of naive materialism or positivism 
+// before I was horrified to realise it was only one step away from subjective idealism.
 
-The statement "what I haven't seen doesn't exist" contains two elements:
+// The statement "what I haven't seen doesn't exist" contains two elements:
 
-- "I" -- the subject of the judgment.
-- "seen" -- the standard of the judgment.
+// - "I" -- the subject of the judgment.
+// - "seen" -- the standard of the judgment.
 
-If I emphasised the "seen" and realised that personal ability is limited but still believed in an objectively verifiable physical world, 
-thus extending the subject of "seen" from "I" to the scientific community or humanity as a whole, and extending "seen" to the objective, 
-public "verifiable," one develops towards materialism, positivism, or naturalism. This is the path I took.
+// If I emphasised the "seen" and realised that personal ability is limited but still believed in an objectively verifiable physical world, 
+// thus extending the subject of "seen" from "I" to the scientific community or humanity as a whole, and extending "seen" to the objective, 
+// public "verifiable," one develops towards materialism, positivism, or naturalism. This is the path I took.
 
-If I emphasised the subject "I," and push it to the extreme, the existence of things depends on "my" perception, 
-then the entire "existence" of things is "to be perceived." 
-Things I cannot perceive do not exist, which leads to subjective idealism.
+// If I emphasised the subject "I," and push it to the extreme, the existence of things depends on "my" perception, 
+// then the entire "existence" of things is "to be perceived." 
+// Things I cannot perceive do not exist, which leads to subjective idealism.
 
-The thought "what I haven't seen doesn't exist" may have been a fork in the road for my philosophy. 
-Perhaps the starting points of some completely opposed ideas are much closer than we thought.
+// The thought "what I haven't seen doesn't exist" may have been a fork in the road for my philosophy. 
+// Perhaps the starting points of some completely opposed ideas are much closer than we thought.
 
 // Then I realised that my method of analysing the "non-existence of a ontological gender identity" 
 // is somewhat similar with @Hume2007Treatise[ps:] subjective empiricist argument for the "non-existence of the self": 
 // I looked inward, saw nothing called "gender identity," only saw many childhood experiences 
 // and my reactions to them being artificially grouped together (@fig-bundle).  
 
-The second thing is that once, when I was little, I asked my mum, "Mum, why are you always the one cooking at home? Why doesn't Dad cook?" 
+// The second thing is that once, when I was little, 
+
+When exploring my childhood gender experience, I also recall a few small childhood memories, 
+one of which is that when I was very, very young, 
+I asked my mum, "Mum, why are you always cooking at home? Why doesn't Dad cook?" 
 My mum said, "Because Dad is tired of working." Then I said, "You work too, aren't you tired?" 
 My mum was very happy, saying I had grown up and cared for her. 
-However, at that time I didn't know what is "caring". I just found a logical flaw. 
+However, at that time I didn't know what is "caring". I just found a logical flaw: if "somebody is tired from work" is a sufficient condition for "not cooking," but mum was also tired from work but still cooked, then the initial statement was not valid. 
 
 Many years later, I learned that this was precisely the "categorical imperative" proposed by @Kant_2011[p:] centuries ago: 
 only follow the maxim that could become a universal law. 
-The young me discovered that my mum's reason, "if you're tired from work, you don't have to cook," could not become a universal law. 
+The young me discovered that my mum's reason, "if somebody is tired from work, they don't have to cook," could not become a universal law. 
 This meant that the initial reason was either false, incomplete, or the entire system was built on an unfair double standard. 
 
 The true, unstated maxim was likely not about tiredness at all, but about socially prescribed gender roles. 
@@ -56,10 +60,10 @@ I asked my parents why there are more precise terminology for paternal relatives
     younger brother and younger male paternal cousins were "dàda" (大大), 
     and younger maternal male cousins were "biǎoshū" (表叔).
 ]
-and they responded with "it's tradition, don't ask stupid questions." 
+and they responded with "it's tradition; don't ask stupid questions." 
 
-This further demonstrates that ignoring politics and traditional culture, analysing questions in a pure epistemological framework, and pointing out the logical fallacies and contradictions, 
-is not conservative, but is extremely radical, almost revolutionary.
+// This further demonstrates that ignoring politics and traditional culture, analysing questions in a pure epistemological framework, and pointing out the logical fallacies and contradictions, 
+// is not conservative, but is extremely radical, almost revolutionary.
 
 // In the notebook including the story about the Sichuan little girl, I found another article I wrote: 
 // The old Chinese saying "Illness falls like a mountain collapsing, but recovers like pulling silk from a cocoon"

@@ -6,9 +6,13 @@ I suspect that the dominant "born this way" narrative is primarily driven by the
 
 Predictive processing offers a promising explanation. On this account, experience informs predictions that operate without our awareness of making an explicit inference @Clark2013Whatever. 
 In recent studies, this framework has been used not only to explain low-level sensory processes but also to account for the influence of culture @constant2021acquisition, including gender @Clausen2021Action @Tacikowski2020Fluidity.
+
+@Tacikowski2020Fluidity[p:] use the full-body ownership illusion. After experiencing the opposite-sex body, participants associate themselves with personalities traditionally assigned to the other gender, such as "competitiveness" or "compassion". 
+The experiment solely induces a bodily illusion rather than a personality illusion. According to the traditional predictive processing theory, the corresponding update should also occur at this level. Because bodily morphology and personality are not the same thing. 
+The inference from a bodily change to a personality change therefore requires more than sensorimotor information. It requires internalised cultural knowledge that links a particular bodily morphology with personality traits. 
 The "Thinking Through Other Minds" (TTOM) model proposed by @Veissi_re_2019[p:] describes how prior experience, cultural scripts, and social learning can structure predictions about social behaviour. 
-Its core claim is that humans acquire shared habits, norms, and expectations through immersion in patterned cultural practice, and that these expectations selectively shape attention and action. 
-Through learning and practising cultural a prioris, we learn what others expect, how they act, and which norms they share. These acquired expectations guide what we attend to and what we do. We thereby "outsource" much of our cognition by inferring the priors of other people. An expectation connecting bodily form with personality can become one of these culturally acquired priors.
+Its core claim is that humans acquire shared habits, norms, and expectations, which shape our attention and action. 
+Through learning and practising cultural a priority, we learn what others expect, how they act, and which norms they share. These acquired expectations guide what we attend to and what we do. An expectation connecting bodily form with personality (or more formally, a gender stereotype) can become one of these culturally acquired priors, and therefore making the aforementioned shift plausible. 
 
 Informed by this theory, I will trace the history of my own gender socialisation, which is presented in this section. 
 The female components of my gender identity will be discussed first, followed by the male components. 
@@ -18,7 +22,7 @@ was shaped by repeated misuse.
 My legal name (the neutral _Jiāo_) was frequently miswritten or mistyped as the feminine _Jiāo_ 
 in my life due to the input method issue mentioned earlier (@fig-name-shoes a, b). 
 I felt ashamed and uncomfortable about it when I was in elementary and middle school, but I gradually came to like it. 
-The cultural a priori association of the feminine _Jiāo_ 
+The cultural a priority association of the feminine _Jiāo_ 
 serves as a foundation when my brain infers the priors of other people. 
 If everyone calls me by the feminine _Jiāo_, then my brain may update its self-model to resolve this persistent prediction error and believe that it is really my name.
 If the shared social prior is that the feminine _Jiāo_ is a girl's name, 
@@ -56,7 +60,7 @@ which were later sold in China.
 The colour of indoor shoes is also usually
 assigned based on gender in Japan, but some schools assign colours by grade level @Kanzaki2019Shogakko. 
 This reveals that the shoe itself has no fixed gender meaning, 
-but artificially assigned in a specific context, which then forms a cultural a priori.
+but artificially assigned in a specific context, which then forms a cultural a priority.
 
 It is also a crucial childhood memory that adults considered my personality to be like a little girl's,
 probably because I liked playing with stuffed animal toys and disliked sports and fighting. 
@@ -105,14 +109,14 @@ This was an envy of a specific function, stemming from a longing for a romantic 
 // Thus it might be a physiological result of pre-existing gender dysphoria, 
 // or it might serve as a key point in a feedback loop that enhanced my gender dysphoria.
 
-Therefore, it is concluded that: the female component of my "gender identity" is 
+Therefore, the female component of my "gender identity" is 
 a synthesis of the internalised reaction to childhood experiences and trauma and the envy of female reproductive function. (@fig-bundle)
 
 #full-width[#figure(
     image("../figures/bundle_of_gender_identity-simplified_2.svg"),
   caption: [
     Origins of the author's gender identity. 
-    Arrows represent my retrospective hypothesised relationships rather than definitely established causal effects.
+    Arrows represent the hypothesised causal relationships.
     Visualised using graphviz @Ellson2001Graphviz 
     and manually corrected with Inkscape @Inkscape.
   ],
@@ -161,3 +165,6 @@ The interpretation is not based on any objective, consistent standard, but serve
 
 Thus, this phenomenon not only occurs in childhood but also appears continuously throughout a person's life. Through a process of cultural learning, which begins in childhood and throughout our lives, we internalize expectations regarding how others perceive us and use these expectations to infer our self-identity and organise our behaviour. When a particular configuration conflicts with these expectations, prediction errors may arise, prompting the individual to adjust their self-model or alter their behaviour. The resulting gender identity does not necessarily align with the sex assigned at birth. 
 
+// I'd also propose that the bullying and parental gender discipline I experienced in childhood was also stemmed from the predictive processing of the bullies and parents. They had learned the social norms and expectations regarding gender, and when they observed my behaviour, which deviated from these norms, they experienced prediction errors. To resolve these errors, they attempted to correct my behaviour through bullying and discipline. According to the active inference theory, organisms have two ways to minimise their surprise, one is to change their internal model, and the other is to change the external world @Pezzulo2024ActiveInference. In this case, the bullies and my dad chose to change my behaviour to make their observation align with their internal model of gender norms. When encountering anomalous input (a boy in red shoes), they employed physical means such as beating me, pulling down my trousers, or throwing my shoes away, to correct the external world to align with their own internal a priori models. 
+
+// I am not replacing moral judgment with "jargons" of the philosophy of mind. In normative ethics, using violence (except in situations such as self-defence) is inherently wrong. Rather, I mean to point out that the core of the problem lies in the gender cultural a priority, and that the genuine solution is abolishing gender itself. 

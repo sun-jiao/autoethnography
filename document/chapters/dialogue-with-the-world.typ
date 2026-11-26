@@ -47,8 +47,7 @@ This act is almost completely isomorphic to the ASAB (Assigned Sex/Gender At Bir
 "Instrumental rationality" is not a form of rationality or reason, otherwise, the concept of reason will be meaningless. 
 For instance, why were swords used in ancient wars, instead of smashing enemies using stones or wood? 
 Because swords were more efficient in killing, which is also a form of instrumental rationality. 
-Clearly, instrumental rationality is just a synonym for "pragmatism". 
-Otherwise, we would arrive at an absurd conclusion that "using swords to kill people is rational."
+We would arrive at an absurd conclusion that "using swords to kill people is rational." 
 The ancients used swords to kill because they were more efficient than stones; the Nazis used gas chambers to kill because they were more efficient than swords. There is no fundamental difference between these two ways of thinking.
 Calculation is almost the oldest methodology in the world.  
 Using a sword instead of a stone or wood to kill someone is a calculation of the efficiency of killing. It has nothing to do with the Enlightenment. 
@@ -107,10 +106,10 @@ My point here is not "whataboutism" or "_tu quoque_". Rather, this is a countere
 
 As a modern nationalist project, Zionism also employed the instrumental rationality and colonial logic. It required calculations of land, population, resources, and security, viewing non-Jewish populations (particularly Palestinians) as resources to be calculated, managed, and controlled. To achieve its instrumental rationality, Zionist armed groups and Israel expelled Palestinians for the so-called "security." 
 
-As early as the 1910s and 1920s, figures such as Ben-Gurion, Weizmann, and Jabotinsky discussed the idea of expelling the Arab population. From the 1930s onward, Zionists began systematically gathering data on Arab villages in Palestine for the purpose of future expulsion plans @pappe2008ethnic. 
+As early as the 1910s and 1920s, figures such as Ben-Gurion, Weizmann, and Jabotinsky discussed the idea of expelling the Arab population. From the 1930s onward, Zionists began systematically gathering data on Arab villages in Palestine for the purpose of future expulsion plans @pappe2008ethnic. Their work was almost isomorphic with the Nazis' desk murderer (schreibtischtäter), especially those who operated Dehomag tabulating machines. 
 
-The instrumental rationality is almost isomorphic to @Adorno1997Dialectic[ps:] critique: Many early Zionists were secular Jews who received European education. This is a product of the Haskalah. However, they believed the Haskalah ideal (Jewish integration into European civilization) was impossible and instead employed another European tool: nationalism, to attempt to establish a Jewish nation-state. The Haskalah's universalist ideal, in its own failure, transformed into its opposite: a particularist, nationalist practice, a dialectical reversal.
-#footnote[I am not arguing that Zionism was a consequence of the Haskalah. Conversely, I consider Zionism to be the biggest enemy of Haskalah, in the same way that Nazism is the biggest enemy of _Aufklärung_. Actually, I am presenting the conclusion that Adorno ought to have reached based on his own logic, which he intentionally ignored to cover the Zionist entity.] 
+This instrumental rationality resembles @Adorno1997Dialectic[ps:] critique: Many early Zionists were secular Jews who received European education. This is a product of the Haskalah. However, they believed the Haskalah ideal (Jewish integration into European civilization) was impossible and instead employed another European tool: nationalism, to attempt to establish a Jewish nation-state. The Haskalah's universalist ideal, in its own failure, transformed into its opposite: a particularist, nationalist practice, a dialectical reversal.
+#footnote[I am not arguing that Zionism was a consequence of the Haskalah. Conversely, I consider Zionism to be the biggest enemy of Haskalah, in the same way that Nazism is the biggest enemy of _Aufklärung_. Rather than proposing my own view, I am presenting the conclusion that Adorno ought to have reached based on his own logic, which he intentionally ignored to cover the Zionist entity.] 
 However, Adorno himself supported Israel.#footnote[ @Braunstein2018Wahrheit[p:p. 36]: Adorno schrieb am 5. Juni 1967, während des Sechstagekrieges, an seine Wiener Freundin Lotte Tobisch: »Wir machen uns schreckliche Sorgen wegen Israel. ... In einem Eck meines Bewußtseins habe ich mir immer vorgestellt, daß das auf Dauer nicht gutgehen wird, aber daß sich das so rasch aktualisiert, hat mich doch völlig überrascht. Man kann nur hoffen, daß die Israelis einst -- weilen immer noch militärisch den Arabern soweit überlegen sind, daß sie die Situation halten können.«] This is profoundly hypocritical. 
 
 // Adorno wrote to his Viennese friend Lotte Tobisch on June 5, 1967, during the Six-Day War: "We are terribly worried about Israel. ... In a corner of my consciousness, I have always imagined that this would not go well in the long run, but that it would actualize so quickly has still completely surprised me. One can only hope that the Israelis are, for the time being, still so militarily superior to the Arabs that they can hold the situation."]
@@ -119,7 +118,7 @@ Similar thing also occurred on Habermas @Habermas2023Principle. Zionist armed gr
 
 Lyotard explicitly supported Israel @Fruteau2024Deleuze. Foucault declined to comment when questioned by Said @Said2000My. Derrida initially (before the Six-Day War) explicitly supported Israel, later shifting his stance, but was still criticised for being too merciful towards Israel @Ryder2013Derrida.
 
-== Sectional Summary
+== Sectional summary
 
 Let us have a look at what we have now:
 
@@ -141,5 +140,14 @@ Let us have a look at what we have now:
 
 Obviously, reason has never been a dominant power in our society. We only have irrationality that disguised as rationality (or did not disguise). Irrationality is the most dominant and oppressive hegemonic power in the world. The whole world is profoundly hypocritical and self-exceptionalist.
 
-There is no such thing as "Germany's special responsibility" in the world. There only exists the universal human reason and morality, and a common destiny shared by us. The Palestinian issue concerns human conscience. There is no space for ambiguity and offering no excuse for supporting Israel.
+As previously demonstrated, the power of the Nazi Germany was clearly built on a this kind of self-exceptionalism, which is a complete betrayal of the Enlightenment spirit, reason, science, universal laws, and "daring to know."
+This is nothing else but a historical self-repeating of the Enabling Act of 1933. By creating a legal "state of exception," it authorised Hitler to bypass the constitution, thereby destroying the Weimar Republic. Every "exception," no matter how big or small, no matter what content is in it, authorises power to override rules, thereby destroying the foundations of justice.
+The problem is not the specific content of an exception, but that it creates a zone where reason, science, empirical evidence, logical consistency, universal moral laws, human rights, and justice are legitimately declared invalid, and power will ultimately do what it wants to do. 
+// Precisely like I have argued in the previous section on my childhood experience, if someone forbids us from thinking and justifying themselves with stupid theories, it indicates that they are plotting to persecute us.
+Hitler invented a racist theory that contradicted evolutionary biology was to persecute Jews, Roma, and Slavs. Modern Germany invented an "Israeli exceptionalism" to persecute Palestinians. And the United States invented a non-universal sanction reason to persecute Cubans.
+The only way to guarantee justice and prevent tyranny is to abolish all zones of exception. Universal laws, including fundamental human rights, must apply to everyone, everywhere, at all times. 
 
+The abandonment of universal reason is not a profound reflection on Nazism. On the contrary, it is itself a manifestation of Nazism's ideological victory. The Nazis not only destroyed life but, on a spiritual level, also destroyed the trust in the only intellectual tradition that could truly resist it -- universal moral rules of the Enlightenment.
+The Nazis had destroyed Germany's rational tradition to such an extent that even the reflection of Nazism still remains within a mindset contaminated by it. They used a new exceptionalism (Germany's guilt and special responsibility towards Israel) to replace the old exceptionalism (Aryan superiority). It is a symptom of the profound damage that Nazism has caused to Germany's intellectual tradition. As the homeland of Kant, Germany has never truly returned to the glorious Enlightenment tradition. It continues to use a tribal, mythical, and irrational narrative to resolve an issue that can only be truly overcome through the universal reason. 
+There is no such thing as "Germany's special responsibility" in the world. There only exists the universal human reason and morality, and a common destiny shared by us. 
+// The Palestinian issue concerns human conscience. There is no space for ambiguity and offering no excuse for supporting Israel. The "special responsibility" is not the profound reflection of Nazism. It is precisely a painful, lingering aftereffect left by the Nazis' ideological virus, a "long Nazism".
