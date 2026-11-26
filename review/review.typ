@@ -1,7 +1,7 @@
 #import "lib.typ": *
 
 #show: cupst.with(
-  title: [Genetics is not a panacea: what quantitative genetics and molecular biology can and cannot tell us about gender identity],
+  title: [What quantitative genetics and molecular biology can and cannot tell us about gender identity],
   short-title: [What genetics can and cannot tell us about gender identity],
 
   authors: (
