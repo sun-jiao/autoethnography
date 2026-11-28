@@ -48,7 +48,7 @@ The real world is chaotic and painful, filled with hypocrisy and lies, while
 reason allowed me to re-establish my subjectivity in this chaotic world, exposing lies, biases, and unreasonable traditions. 
 When I think, I am no longer that pitiable child, who was bullied for their personalities and gender expression, and suffered from nightmares at night. I possess a power of justice that all evil persons cannote destroy.
 I remember very clearly when I was being bullied, how my heart raced, my legs trembled, and tears streamed down my face uncontrollably, 
-while I insisted on telling them, "You only hit me because your ideas are all unreasonable, because you can't win a debate against me." 
+while I insisted on telling them, "You only hit me because your ideas are all unreasonable, because you can't win a debate." 
 Reason has never been masculine. It is intimately intertwined with the most feminine experience of my gender identity. 
 #footnote[I am not saying "reason is a feminine trait," which is another form of gender stereotype. 
 I am saying that my love for reason and universalism shares a common origin with the female component of my gender identity.]

@@ -62,6 +62,8 @@ I asked my parents why there are more precise terminology for paternal relatives
 ]
 and they responded with "it's tradition; don't ask stupid questions." 
 
+Another incident occurred when I was in elementary school: I sang off-key, and some classmates mocked me and demanded I get off the stage. Meanwhile, another classmate sang even more out of tune and even got the lyrics wrong, yet these classmates applauded them. I stood up right then and asked, "They sang even worse than I did; why aren't you mocking them? Singing off-key isn't the real reason you're mocking on me. Either tell me the actual reason, or just admit that you simply don't like me and want to mock me arbitrarily. Why are you pretending that you're mocking me because I sang off-key?"
+
 // This further demonstrates that ignoring politics and traditional culture, analysing questions in a pure epistemological framework, and pointing out the logical fallacies and contradictions, 
 // is not conservative, but is extremely radical, almost revolutionary.
 
