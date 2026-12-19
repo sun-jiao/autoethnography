@@ -35,7 +35,7 @@ accompanied by strong emotional feedback such as ridicule, discipline, exclusion
 This series of interactions shaped the individual's perception of "gender" like a network. 
 The brain itself is a complex system; a clean, linear chain of events is actually highly unlikely. Its state is determined non-linearly by a multitude of interacting factors, such as repetition frequency, emotional intensity, traumatic memories, and specific situational contexts.
 
-Another potential objection is that the predictive processing theory is not falsifiable, being able to explain any phenomenon. However, I believe this is not the case. @Tacikowski2020Fluidity[p:] have already demonstrated that bodily illusions can trigger a shift at the level of personality. Even if we assume that the underlying neuroscientific mechanism is not predictive processing, it at least illustrates that cultural priors can play a role in unconscious inferential processes. My analysis of my childhood experiences aligns with it. 
+@Tacikowski2020Fluidity[p:] have already demonstrated that bodily illusions can trigger a shift at the level of personality. Even if we assume that the underlying neurological mechanism is not predictive processing, it at least illustrates that cultural priors can play a role in unconscious inferential processes. My analysis of my childhood experiences still aligns with it. 
 
 // Additionally, when searching for physical evidence, I found a notebook with a story I wrote about a Japanese rescue team member who became friends with a Chinese victim of the Wenchuan earthquake when he came to China in 2008. 
 // After the 3/11 earthquake, the Chinese family was very worried about their Japanese friend's safety and couldn't contact him. 

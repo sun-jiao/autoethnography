@@ -5,7 +5,7 @@
 In this section, I will demonstrate that reason has never been dominant in our society,
 rather, irrationality is a long-established hegemony.
 This section might be extremely off-topic, especially those on German politics, Cuba, Nazism and Zionism.
-However, the critique of science and reason by Frankfort school and post-structuralism precisely started from the history of Nazism.
+However, the critique of science and reason by Frankfurt school and post-structuralism precisely started from the history of Nazism.
 They would continue to criticise me based on these conclusions drawn from Nazism if I did not discuss it,
 therefore threatening the structure of the whole article.
 Thus, this is an unavoidable point.
@@ -65,7 +65,8 @@ Moreover, Why are they inferior to Germans? How do you define inferiority and su
 Which area of the brain is related to the inferiority? What are the anatomical differences between inferior and superior people? How do you prove it?
 How to prove that these people generally have this brain structure? 
 What selection pressures made morally inferior individuals have higher fitness and leave more offspring in these people?
-If you asked these questions, you would definitely be arrested by the Gestapo.
+If you asked these questions, you would definitely be arrested by the Gestapo. 
+And if the German public had been well-trained in philosophy and science, they would have regarded Hitler as a fool.
 
 If Hitler's justification was that "they did not adapt to my Nationalsozialismus environment; look: they are indeed going extinct in the extermination camps," then this is completely a circular reasoning: we must kill them, because they are inferior, we're killing them manifested that they did not adapt to our environment, and they did not adapt to the environment demonstrated that they are inferior. This logic is empty. "Jews, Roma, and Slavs" could be replaced by any other ethnic group without undermining this logic. So, actually, it is just saying: "I have the ability to kill you." 
 
