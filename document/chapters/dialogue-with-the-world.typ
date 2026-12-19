@@ -43,17 +43,18 @@ This act is almost completely isomorphic to the ASAB (Assigned Sex/Gender At Bir
 
 == Nazis were irrational
 
-@Adorno1997Dialectic[p:] made a foundational misdiagnosis. Nazism is not rational at all. 
-"Instrumental rationality" is not a form of rationality or reason, otherwise, the concept of reason will be meaningless. 
-For instance, why were swords used in ancient wars, instead of smashing enemies using stones or wood? 
-Because swords were more efficient in killing, which is also a form of instrumental rationality. 
-We would arrive at an absurd conclusion that "using swords to kill people is rational." 
-The ancients used swords to kill because they were more efficient than stones; the Nazis used gas chambers to kill because they were more efficient than swords. There is no fundamental difference between these two ways of thinking.
-Calculation is almost the oldest methodology in the world.  
-Using a sword instead of a stone or wood to kill someone is a calculation of the efficiency of killing. It has nothing to do with the Enlightenment. 
-// What Adam did in _Genesis_ was classification. He named and classified all the animals.
+// @Adorno1997Dialectic[p:] made a foundational misdiagnosis. Nazism is not rational at all. 
+// "Instrumental rationality" is not a form of rationality or reason, otherwise, the concept of reason will be meaningless. 
+// For instance, why were swords used in ancient wars, instead of smashing enemies using stones or wood? 
+// Because swords were more efficient in killing, which is also a form of instrumental rationality. 
+// We would arrive at an absurd conclusion that "using swords to kill people is rational." 
+// The ancients used swords to kill because they were more efficient than stones; the Nazis used gas chambers to kill because they were more efficient than swords. There is no fundamental difference between these two ways of thinking.
+// Calculation is almost the oldest methodology in the world.  
+// Using a sword instead of a stone or wood to kill someone is a calculation of the efficiency of killing. It has nothing to do with the Enlightenment. 
+// // What Adam did in _Genesis_ was classification. He named and classified all the animals.
 
-Secondly, if Jews, Roma, and Slavs were "inferior races," then according to evolutionary theory, 
+// Secondly, i
+If Jews, Roma, and Slavs were "inferior races," then according to evolutionary theory, 
 they would soon naturally become extinct. Why didn't Hitler simply wait for it and then seize their land and property peacefully? 
 Why did Hitler launch a large-scale genocide against them? 
 If they did not become extinct through natural selection, then this proves that they were not "inferior races," thus falsifying Hitler's hypothesis. 
@@ -94,7 +95,7 @@ Germany's so-called "overcoming the past" is filled with a series of lies, self-
 Germany's military aid to Israel's genocide crime in Gaza @Soussi2023War, defining the Boycott, Divestment, and Sanctions (BDS) movement and accusing Israel of genocide as so-called "anti-Semitism" @Kuras2023Strange@Whittle2024Germany is also this kind of exceptionalism. The concept of "special responsibility" is not a universal principle; it is an exceptionalist political tool used to justify specific foreign policies. It allows Germany to hypocritically present its geopolitical actions as an inevitable "moral" responsibility stemming from its unique history, rather than a matter of its national geopolitical interest. 
 
 Moreover, what does Israel have to do with the Nazis' genocide of Jews? Especially considering that Israel was not even established at that time. The Nazis' genocide of Jews was a crime against the Jewish people, not a crime against Israel. Israel is a legal entity established in 1948. 
-If Germany has a "special responsibility" towards Israel because of Nazis' genocide towards Jews, there is a frightening, hidden logic: "Israel," a sovereign state, has an inherent relationship with Jews, an ethnic group. This is almost isomorphic with the Nazis' racial theory that claimed a relationship between Germany and "Aryans." 
+If Germany has a "special responsibility" towards Israel because of Nazis' genocide towards Jews, there is a hidden logic: "Israel", a sovereign state, has an inherent relationship with Jews, an ethnic group. This is almost isomorphic with the Nazis' racial theory that claimed a relationship between Germany and "Aryans." 
 
 == The United States is irrational
 
@@ -102,11 +103,19 @@ When the United Nations General Assembly passed a resolution condemning U.S. san
 
 My point here is not "whataboutism" or "_tu quoque_". Rather, this is a counterexample demonstrating that the implied proposition "if state X confiscates private property, then the U.S. should impose sanctions on X" is not a universal maxim. Therefore, this is not the actual reason for the sanctions. Just like "dad worked hard" was not the real reason why he did not cook. 
 
+== Zionism is irrational
+
+Ancestral ties are not sovereignty. Otherwise, Britain would have the right to colonise Africa, given that British people possess ancestry that can be genetically traced back to _Australopithecines_.#footnote()[Feel familiar? I once used "_Australopithecus_" to refute my dad. It's a fascinating example.] Historical or cultural connections are not sovereignty either, otherwise, Russia would have a claim to sovereignty over Kyiv. Persecution in Europe cannot generate a right to another territory. The fact that the Irish were persecuted under British rule certainly did not give them a right to colonise the America or Africa. Religious ties are not sovereignty, as religion is changeable (for instance, the Bnei Menashe in India have no actual Levantine ancestry). Following this logic, Africans or Latin Americans who have converted to Catholicism would have a claim to Vatican. 
+
+"Self-determination" is not a valid justification, because the right of self-determination belongs to a civic nation comprising all inhabitants of a territory. For example, the Hutus and Tutsis of Rwanda belong to the same "nation", whereas the Hutus of Rwanda and those of Burundi (or vice versa, Tutsis of the two countries) do not constitute a single "nation". They cannot collectively establish a "Hutu state" or a "Tutsi state," nor do they have the right to expel Tutsis from a "Hutu state" or Hutus from a "Tutsi state." Consequently, in terms of "self-determination," Polish Jews and ethnic Poles belong to the same "nation," as do German Jews and ethnic Germans, yet none of these groups belong to the same "nation" as the Jews who have lived in Palestine for generations (the Old Yishuv). 
+
+No argument for the Zionism can be universalised. It is a particularist ideology that is fundamentally incompatible with Enlightenment universalism.
+
 == Adorno, Habermas, Derrida, Lyotard, and Foucault are all irrational
 
 As a modern nationalist project, Zionism also employed the instrumental rationality and colonial logic. It required calculations of land, population, resources, and security, viewing non-Jewish populations (particularly Palestinians) as resources to be calculated, managed, and controlled. To achieve its instrumental rationality, Zionist armed groups and Israel expelled Palestinians for the so-called "security." 
 
-As early as the 1910s and 1920s, figures such as Ben-Gurion, Weizmann, and Jabotinsky discussed the idea of expelling the Arab population. From the 1930s onward, Zionists began systematically gathering data on Arab villages in Palestine for the purpose of future expulsion plans @pappe2008ethnic. Their work was almost isomorphic with the Nazis' desk murderer (schreibtischtäter), especially those who operated Dehomag tabulating machines. 
+As early as the 1890s to 1920s, figures such as Herzl, Motzkin, Weizmann, and Jabotinsky discussed the idea of expelling the Arab population. From the 1930s onward, Zionists began systematically gathering data on Arab villages in Palestine for the purpose of future expulsion plans @pappe2008ethnic. Their work was almost isomorphic with the Nazis' desk murderer (schreibtischtäter), especially those who operated Dehomag tabulating machines. 
 
 This instrumental rationality resembles @Adorno1997Dialectic[ps:] critique: Many early Zionists were secular Jews who received European education. This is a product of the Haskalah. However, they believed the Haskalah ideal (Jewish integration into European civilization) was impossible and instead employed another European tool: nationalism, to attempt to establish a Jewish nation-state. The Haskalah's universalist ideal, in its own failure, transformed into its opposite: a particularist, nationalist practice, a dialectical reversal.
 #footnote[I am not arguing that Zionism was a consequence of the Haskalah. Conversely, I consider Zionism to be the biggest enemy of Haskalah, in the same way that Nazism is the biggest enemy of _Aufklärung_. Rather than proposing my own view, I am presenting the conclusion that Adorno ought to have reached based on his own logic, which he intentionally ignored to cover the Zionist entity.] 
@@ -133,6 +142,7 @@ Let us have a look at what we have now:
 + Nazis, who did not believe that Jews, Roma, and Slavs were "inferior races."
 + Germany government, who does not believe in the principle of generality.
 + United States government, who does not support the protection of private property. 
++ Zionists, whose ideology is not universalisable. 
 + Theodor Adorno, who did not oppose the instrumental rationality.
 + Jürgen Habermas, who does not believe in communicative rationality and constitutional patriotism.
 + Jaque Derrida, who do not respect "Others."

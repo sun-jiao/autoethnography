@@ -6,14 +6,14 @@
   authors: (
     (
       name: "Jiao Sun",
-      // affiliation: ("affi1", ),
+      affiliation: ("affi1", ),
       // email: "j.sun@pgr.reading.ac.uk",
       orcid: "0000-0002-5028-8132",
     ),
   ),
-  // affiliations: (
-  //   (id: "affi1", name: "Division of Ecology and Evolutionary Biology, School of Biological Science, University of Reading, Whiteknights, Reading, RG6 6EX, United Kingdom"),
-  // ),
+  affiliations: (
+    (id: "affi1", name: "School of Biological Science, University of Reading, Whiteknights, Reading, RG6 6EX, United Kingdom"),
+  ),
   
   // abstract: [
   //  In this autobiography, I present a comprehensive personal journey of myself as a transgender (gender-fluid) evolutionary biologist, examining the origins of my gender identity. I analyse my own gendered experiences through the lens of predictive processing theory, revealing that my so-called "gender identity" is not an innate, ontological essence, but a complex synthesis of internalised social norms, childhood trauma, and reactions to the society that repeatedly assigned gendered meaning to neutral behaviours, objects, and personality traits.
@@ -48,7 +48,7 @@
 
 #include "chapters/experience.typ"
 
-= A gendered brain, a predictive machine
+= Gendered in a gendered world
 
 #include "chapters/my-gender-identity.typ"
 
@@ -56,7 +56,7 @@
 
 #include "chapters/vertigo.typ"
 
-= The truth sets me free<sec:childhood-philosophy>
+= Childhood Philosophy<sec:childhood-philosophy>
 
 #include "chapters/my-philosophy.typ"
 
@@ -73,6 +73,10 @@
 = A standpoint against the standpoint epistemology
 
 #include "chapters/dark-cloud.typ"
+
+// = Naturalised Foucault
+
+// #include "chapters/ps-alternative-narrative.typ"
 
 = An answer to the question: What is Enlightenment?
 

@@ -15,7 +15,7 @@
   affiliations: (
     (
       id: "affi1",
-      name: "Division of Ecology and Evolutionary Biology, School of Biological Sciences, University of Reading, Whiteknights, Reading, RG6 6EX, United Kingdom",
+      name: "School of Biological Sciences, University of Reading, Whiteknights, Reading, RG6 6EX, United Kingdom",
     ),
   ),
 

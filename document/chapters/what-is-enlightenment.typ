@@ -135,5 +135,7 @@ I was born in a small town in a third-world country. I am not European, not whit
 Reason is not a form of hegemony. It is a small and fragile flame in this dark and cold world. It's worth doing anything to protect it.
 What I have done is using the powerful, rational subject constructed in the Enlightenment to resist any irrational violence, precisely like the anonymous prisoner in the Mauthausen concentration camp. Universalism and rationalism are not a claim to power. It is the requirement that keeps me alive. It is a relentless pursuit of a pure justice, a justice that can even empower an ultimate outsider like me. The goal of Enlightenment is to use the light of reason to enlighten all the darkness of pre-modern superstition, privilege, exceptionalism, dogmatism, tribalism, and obscurantism, to create a world where there is no pain and harm, a world where no child will be bullied for wearing a pair of "wrong" shoes. 
 
+Transgender rights are integral to the spirit of the Enlightenment. The struggle for transgender rights is an indivisible part of the Enlightenment.
 We shatter all darkness, letting the light of Reason to shine forth. 
+
 Truth sets us free (_Veritas nos liberabit_)! 

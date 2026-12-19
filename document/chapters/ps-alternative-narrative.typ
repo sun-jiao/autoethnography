@@ -77,10 +77,12 @@ The superposition of these three memories constructs the girls' bathroom as a pa
 
 // This act is a prime example of queer reappropriation, and queer reappropriation itself is a practice with the nature of a pharmakon. The word "queer" itself is the most famous example of the queer community reappropriating an oppressive tool and stigma (poison) into a symbol of community pride and identity (remedy). My action was to turn a technological tool designed for misogyny inward, using it for self-construction and self-healing. The political potential of queer practice often lies not in creating "pure," utopian tools free from the contamination of the oppressive system, but in seizing the contaminated, "toxic" tools within that system and using them to resist the system's own logic. The power of reappropriation comes precisely from its impurity.
 
-== Summary
+== Sectional summary
 
-Many higher-level empirical observations and descriptions of post-structuralism their relativism, anti-realistic, anti-universalist, anti-Enlightenment, and anti-rational meta-premises. They can actually be built on a naturalistic ontological foundation. 
-For example, the ideas that how others treat a person can change their self-perception, or complex personal experiences can affect a person's feeling toward a particular space, are fully compatible with predictive processing and embodied cognition. 
+Some observations and descriptions of post-structuralism emphasises their relativism, anti-realistic, anti-universalist, anti-Enlightenment, and anti-rational meta-premises. However, they can actually be built on a naturalistic ontological foundation. 
+For example, the ideas that how others treat a person can change their self-perception, or complex personal experiences can affect a person's feeling toward a particular space, are fully compatible with predictive processing and embodied cognition, especially through the TTOM framework @Veissi_re_2019. 
+Therefore, opposing the post-structuralist dissolution of universal reason does not necessarily reject their high-level observations. 
+Foucault's observations of hospitals, asylums, schools, and prisons constitute valid empirical evidence. They can perfectly be reinterpreted within a naturalistic theoretical framework.
 
 
 // #bibliography("../references.bib", style: "apa")
