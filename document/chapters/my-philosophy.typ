@@ -33,9 +33,9 @@
 When exploring my childhood gender experience, I also recall a few small childhood memories, 
 one of which is that when I was very, very young, 
 I asked my mum, "Mum, why are you always cooking at home? Why doesn't Dad cook?" 
-My mum said, "Because Dad is tired of working." Then I said, "You work too, aren't you tired?" 
+My mum said, "Because Dad is tired from working." Then I said, "You work too, aren't you tired?" 
 My mum was very happy, saying I had grown up and cared for her. 
-However, at that time I didn't know what is "caring". I just found a logical flaw: if "somebody is tired from work" is a sufficient condition for "not cooking," but mum was also tired from work but still cooked, then the initial statement was not valid. 
+However, at that time I didn't know what "caring" was. I just found a logical flaw: if "somebody is tired from work" is a sufficient condition for "not cooking," but mum was also tired from work but still cooked, then the initial statement was not valid. 
 
 Many years later, I learned that this was precisely the "categorical imperative" proposed by @Kant_2011[p:] centuries ago: 
 only follow the maxim that could become a universal law. 
@@ -43,14 +43,14 @@ The young me discovered that my mum's reason, "if somebody is tired from work, t
 This meant that the initial reason was either false, incomplete, or the entire system was built on an unfair double standard. 
 
 The true, unstated maxim was likely not about tiredness at all, but about socially prescribed gender roles. 
-The actual operating principle might have been something like: "Women in the household is responsible for cooking, regardless of her tiredness." 
+The actual operating principle might have been something like: "Women in the household are responsible for cooking, regardless of their tiredness." 
 A rational being cannot will a universal law that assigns duties based on arbitrary characteristics like gender 
 rather than on a fair, impartial, and rational distribution of labour. 
 Such a law would treat certain rational agents merely as a means to get food, 
 which violates Kant's second formulation of the categorical imperative, the Formula of Humanity.
 
 A very similar incident was when I was visiting relatives as a child and questioned the division of kinship terms in our local dialect. 
-I asked my parents why there are more precise terminology for paternal relatives than for maternal relatives, 
+I asked my parents why there was more precise terminology for paternal relatives than for maternal relatives, 
 #footnote[
     In my dialect (Jiao-Liao Mandarin),
     one's mother's brothers and male cousins were all "jiù" (舅), and her sisters and female cousins were all "yí" (姨). 

@@ -17,7 +17,7 @@ In the photo I brought (@fig-name-shoes), I was wearing such shoes, and a classm
 The story of visiting the museum is similar. 
 It is clear and real in my brain that I was mocked and heckled by some boys, urging me to get down so they could play, 
 and I was crying in a corner while enviously watching the girls' group encouraging each other. 
-The memory of my name being misspelled in childhood is also like this. 
+The memory of my name being misspelt in childhood is also like this. 
 I remember my mum angrily saying, "Can't they see it is a boy in the photo? Why would they use this character?" 
 and demanding that I go to school the next day and have the teacher change the name tag. 
 This still happens today; many friends who clearly know my legal name, and even government officials, have typed my name as the feminine version (@fig-name-shoes).
@@ -29,7 +29,7 @@ Subsequently, I even began to question those detailed and rich memories, as they
 I tried to find physical evidence, such as the photos of me wearing red shoes and the middle school's name tag with the wrong name. 
 I also found the book _Letter from an Unknown Woman_, which I read as a child, but most of my memories lack such corroborating evidence.
 
-Although a direct single causal chain like "being bullied because of the shoes, therefore self identifying as a girl" might be hindsight bias, the social pattern indeed repeatedly appeared throughout my socialisation, summarised from a large amount of memory data: 
+Although a direct single causal chain like "being bullied because of the shoes, therefore self-identifying as a girl" might be hindsight bias, the social pattern indeed repeatedly appeared throughout my socialisation, summarised from a large amount of memory data: 
 the individual's neutral personality traits, behaviours, and used items were repeatedly labelled with "gender" by the external social environment, 
 accompanied by strong emotional feedback such as ridicule, discipline, exclusion, and even trauma. 
 This series of interactions shaped the individual's perception of "gender" like a network. 

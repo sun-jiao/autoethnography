@@ -2,17 +2,17 @@
 
 After the puzzlement and online conflicts, I read some neurological studies. 
 
-I suspect that the dominant "born this way" narrative is primarily driven by the subjective experience of many transgender people. I explicitly admit this experience. I also feel that my gender identity subjectively very "innate". However, I suggest that we should describe this experience as "pre-reflective" rather than "innate". Because a neurological process can be acquired, yet subjectively feels like "innate" @Gutchess2006@Kitayama_2010@Mason_2010@Qu_2021. Subjective experience does not prove that the trait is actually innate. Our subjective experience is about how a process operates: through embodied habits, rapidly and without deliberate reflection. "Innate", on the other hand, concerns how that process originated. 
+I suspect that the dominant "born this way" narrative is primarily driven by the subjective experience of many transgender people. I explicitly admit this experience. I also feel that my gender identity is subjectively very "innate". However, I suggest that we should describe this experience as "pre-reflective" rather than "innate", because a neurological process can be acquired yet subjectively feel "innate" @Gutchess2006@Kitayama_2010@Mason_2010@Qu_2021. Subjective experience does not prove that the trait is actually innate. Our subjective experience is about how a process operates: through embodied habits, rapidly and without deliberate reflection. "Innate", on the other hand, concerns how that process originated. 
 
 Predictive processing offers a promising explanation. On this account, experience informs predictions that operate without our awareness of making an explicit inference @Clark2013Whatever. 
 In recent studies, this framework has been used not only to explain low-level sensory processes but also to account for the influence of culture @constant2021acquisition, including gender @Clausen2021Action @Tacikowski2020Fluidity.
 
 @Tacikowski2020Fluidity[p:] use the full-body ownership illusion. After experiencing the opposite-sex body, participants associate themselves with personalities traditionally assigned to the other gender, such as "competitiveness" or "compassion". 
-The experiment solely induces a bodily illusion rather than a personality illusion. According to the traditional predictive processing theory, the corresponding update should also occur at this level. Because bodily morphology and personality are not the same thing. 
+The experiment solely induces a bodily illusion rather than a personality illusion. According to the traditional predictive processing theory, the corresponding update should also occur at this level, because bodily morphology and personality are not the same thing. 
 The inference from a bodily change to a personality change therefore requires more than sensorimotor information. It requires internalised cultural knowledge that links a particular bodily morphology with personality traits. 
 The "Thinking Through Other Minds" (TTOM) model proposed by @Veissi_re_2019[p:] describes how prior experience, cultural scripts, and social learning can structure predictions about social behaviour. 
 Its core claim is that humans acquire shared habits, norms, and expectations, which shape our attention and action. 
-Through learning and practising cultural a priority, we learn what others expect, how they act, and which norms they share. These acquired expectations guide what we attend to and what we do. An expectation connecting bodily form with personality (or more formally, a gender stereotype) can become one of these culturally acquired priors, and therefore making the aforementioned shift plausible. 
+Through learning and practising cultural priors, we learn what others expect, how they act, and which norms they share. These acquired expectations guide what we attend to and what we do. An expectation connecting bodily form with personality (or more formally, a gender stereotype) can become one of these culturally acquired priors, therefore making the aforementioned shift plausible. 
 
 Informed by this theory, I will trace the history of my own gender socialisation, which is presented in this section. 
 The female components of my gender identity will be discussed first, followed by the male components. 
@@ -22,7 +22,7 @@ was shaped by repeated misuse.
 My legal name (the neutral _Jiāo_) was frequently miswritten or mistyped as the feminine _Jiāo_ 
 in my life due to the input method issue mentioned earlier (@fig-name-shoes a, b). 
 I felt ashamed and uncomfortable about it when I was in elementary and middle school, but I gradually came to like it. 
-The cultural a priority association of the feminine _Jiāo_ 
+The cultural _a priori_ association of the feminine _Jiāo_ 
 serves as a foundation when my brain infers the priors of other people. 
 If everyone calls me by the feminine _Jiāo_, then my brain may update its self-model to resolve this persistent prediction error and believe that it is really my name.
 If the shared social prior is that the feminine _Jiāo_ is a girl's name, 
@@ -33,7 +33,7 @@ then my brain may update its self-model to resolve this prediction error and bel
   caption: [
     Factors that shaped the author's gender identity: 
     a) the author's name was spelt as the feminine homophone on their middle school name tags; 
-    b) author's border pass in Nyalam County, Xizang (Tibet), 
+    b) the author's border pass in Nyalam County, Xizang (Tibet), 
     with the name spelt as the feminine homophone; 
     c-d) photos of the author wearing red shoes in childhood.
   ],
@@ -42,7 +42,7 @@ then my brain may update its self-model to resolve this prediction error and bel
 Another memory involves the footwear I wore in primary school, 
 which my classmates considered "girls' shoes." 
 It was actually a part of our school uniform, and the colours were segregated by gender: 
-red for girls and blue for boys, and were mandatory in school. 
+red for girls and blue for boys, and they were mandatory in school. 
 Unfortunately -- or perhaps fortunately in hindsight -- I wore the red version (@fig-name-shoes c, d). 
 Because of this, I faced physical bullying: my shoes were thrown away, 
 my trousers were pulled down by bad kids to "check whether I was a girl", 
@@ -55,12 +55,12 @@ the brain might update the self-model to "I am a girl" to minimise the predictio
 
 These shoes likely originated from Japanese indoor shoes (上履き, _uwabaki_), 
 mainly used in schools and kindergartens in Japan. 
-Chinese clothing factories might produce these shoes to export to Japan, 
+Chinese clothing factories might have produced these shoes to export to Japan, 
 which were later sold in China. 
 The colour of indoor shoes is also usually
 assigned based on gender in Japan, but some schools assign colours by grade level @Kanzaki2019Shogakko. 
 This reveals that the shoe itself has no fixed gender meaning, 
-but artificially assigned in a specific context, which then forms a cultural a priority.
+but is artificially assigned one in a specific context, which then forms a cultural prior.
 
 It is also a crucial childhood memory that adults considered my personality to be like a little girl's,
 probably because I liked playing with stuffed animal toys and disliked sports and fighting. 
@@ -71,7 +71,7 @@ The girls were friendly, and they were kind to me, so I enjoyed playing with the
 One thing I remember vividly is when we visited a museum with an interactive exhibit. 
 Our class was split into two groups, boys and girls. 
 When the boys' group played, if someone failed, they were harshly mocked and heckled by the majority, 
-telling them to get down quickly and not waste others' time. 
+and told to get down quickly and not waste others' time. 
 When the same thing happened in the girls' group, she would get encouragement. I really envied the girls' group at that moment. 
 
 // %Children have no gender bias and imitate and learn all behaviours within their capabilities, and the gender meaning is externally imposed. I might have some innate personality traits and temperaments from my nervous system that are like the "feminine temperament" in gender stereotypes, making me more willing to imitate specific behaviours. However, these innate traits are fundamentally neutral. It has nothing to do with gender before being interpreted by adults as "this is girls' behaviour."
@@ -110,7 +110,7 @@ This was an envy of a specific function, stemming from a longing for a romantic 
 // or it might serve as a key point in a feedback loop that enhanced my gender dysphoria.
 
 Therefore, the female component of my "gender identity" is 
-a synthesis of the internalised reaction to childhood experiences and trauma and the envy of female reproductive function. (@fig-bundle)
+a synthesis of the internalised reaction to childhood experiences and trauma and the envy of female reproductive function (@fig-bundle).
 
 #full-width[#figure(
     image("../figures/bundle_of_gender_identity-simplified_2.svg"),
@@ -142,7 +142,7 @@ a synthesis of the internalised reaction to childhood experiences and trauma and
 // %Subsequently, I turned to another question: Is my "gender identity" really "female"? This seems to be a Texas Sharpshooter Fallacy. Before I began my analysis, I had presupposed that "I have a strong sense of identity with female identity and related social symbols." However, sometimes I very naturally and automatically think of myself as "male," especially when arguing with trans-exclusionary radical feminists (TERFs) online.
 
 On the other hand, the male components are relatively simple: 
-body representation congruence and the external imposed male socialisation. 
+body representation congruence and the externally imposed male socialisation. 
 
 In particular, there is a representative anecdote worth mentioning. 
 Some "feminist" users claimed that all men should be held responsible for gender inequality. 
@@ -151,20 +151,20 @@ As long as there is one man who opposes patriarchy, their statement can be negat
 They claimed that my argument was because "you're a man" and I had been "triggered" because they "hit your (my) weak spot":
 "You think reason is more important than the real suffering of women. This is a manifestation of male privilege. 
 You fundamentally do not understand our female experience." 
-While the truth is precisely the opposite: it is because I was arguing with them to defend my ethical principles against irrationality and collective responsibility, and in this process, 
+However, the truth is precisely the opposite: it is because I was arguing with them to defend my ethical principles against irrationality and collective responsibility, and in this process, 
 I was labelled as "male," which enhanced the masculine aspect of my self-identity. 
 If "I support reason" and the social expectation is "reason is a male privilege", 
 then my brain updated my self-model to minimise the prediction error: maybe I am "male." 
 
 Ironically, when debating with Chinese racists who said that "all Japanese people are guilty, there is no innocent one under the atomic bomb" #footnote[referring to Hiroshima and Nagasaki], 
-they claimed that my humanitarian opinion is "women's kindness." #footnote[妇人之仁, _fù rén zhī rén_, an old Chinese idiom literally means "women's kindness", usually referring to "excessive tendency to clemency" or being "too soft-hearted" in a pejorative sense.]
+they claimed that my humanitarian opinion is "women's kindness." #footnote[妇人之仁, _fù rén zhī rén_, an old Chinese idiom literally meaning "women's kindness", usually referring to "excessive tendency to clemency" or being "too soft-hearted" in a pejorative sense.]
 If the social expectation is "women are kind," then my brain updated my self-model to minimise the prediction error: maybe I am "female."
 How the same ethical stance is interpreted and what "gender" it is assigned depends entirely on the external sociocultural framework, 
 the observer's position, and even an instrumental purpose in a specific context. 
 The interpretation is not based on any objective, consistent standard, but serves the interpreter's own political agenda. 
 
-Thus, this phenomenon not only occurs in childhood but also appears continuously throughout a person's life. Through a process of cultural learning, which begins in childhood and throughout our lives, we internalize expectations regarding how others perceive us and use these expectations to infer our self-identity and organise our behaviour. When a particular configuration conflicts with these expectations, prediction errors may arise, prompting the individual to adjust their self-model or alter their behaviour. The resulting gender identity does not necessarily align with the sex assigned at birth. 
+Thus, this phenomenon not only occurs in childhood but also appears continuously throughout a person's life. Through a process of cultural learning, which begins in childhood and continues throughout our lives, we internalise expectations regarding how others perceive us and use these expectations to infer our self-identity and organise our behaviour. When a particular configuration conflicts with these expectations, prediction errors may arise, prompting the individual to adjust their self-model or alter their behaviour. The resulting gender identity does not necessarily align with the sex assigned at birth. 
 
-I'd also propose that the bullying and parental gender discipline I experienced in childhood was also stemmed from the predictive processing of the bullies and parents. They had learned the social norms and expectations regarding gender, and when they observed my behaviour, which deviated from these norms, they experienced prediction errors. To resolve these errors, they attempted to correct my behaviour through bullying and discipline. According to the active inference theory, organisms have two ways to minimise their surprise, one is to change their internal model, and the other is to change the external world @Pezzulo2024ActiveInference. In this case, the bullies and my dad chose to change my behaviour to make their observation align with their internal model of gender norms. When encountering anomalous input (a boy in red shoes), they employed physical means such as beating me, pulling down my trousers, or throwing my shoes away, to correct the external world to align with their own internal a priori models. 
+I'd also propose that the bullying and parental gender discipline I experienced in childhood stemmed from the predictive processing of the bullies and parents. They had learned the social norms and expectations regarding gender, and when they observed my behaviour, which deviated from these norms, they experienced prediction errors. To resolve these errors, they attempted to correct my behaviour through bullying and discipline. According to the active inference theory, organisms have two ways to minimise their surprise: one is to change their internal model, and the other is to change the external world @Pezzulo2024ActiveInference. In this case, the bullies and my dad chose to change my behaviour to make their observation align with their internal model of gender norms. When encountering anomalous input (a boy in red shoes), they employed physical means such as beating me, pulling down my trousers, or throwing my shoes away, to correct the external world to align with their own internal a priori models. 
 
-I am not replacing moral judgment with "jargons" of the philosophy of mind. In normative ethics, using violence (except in situations such as self-defence) is inherently wrong. Rather, I mean to point out that the core of the problem lies in the gender cultural a priority, and that the genuine solution is abolishing gender itself. 
+I am not replacing moral judgment with "jargon" of the philosophy of mind. In normative ethics, using violence (except in situations such as self-defence) is inherently wrong. Rather, I mean to point out that the core of the problem lies in the gender cultural prior, and that the genuine solution is abolishing gender itself. 

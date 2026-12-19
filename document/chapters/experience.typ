@@ -5,15 +5,15 @@ For instance, once, while discussing physical fitness tests, I said "my 800-metr
 A friend said, "It's 1000 metres." I didn't respond directly, joking, "It's actually 800 plus." 
 They jokingly asked if I was a girl.
 #footnote[In Chinese universities, the long-distance running test is 1000 metres for male students and 800 metres for female students.]
-I didn't deny it directly, replying with a Chinese internet slang means "to be honest, yes".
+I didn't deny it directly, replying with Chinese internet slang meaning "to be honest, yes".
 
-I also have a strong desire to adopt a more feminine name: 娇 (_Jiāo_, will be addressed as "the feminine _Jiāo_"). 
+I also have a strong desire to adopt a more feminine name: 娇 (_Jiāo_, hereafter referred to as "the feminine _Jiāo_"). 
 This character means "cute" or "adorable" and features the "woman" radical (@JiaoMDBG[b:], as well as its traditional form in @JiaoLYT[b:]). 
-It is a homophone and graphically like my legal name (骄, _Jiāo_, means "pride", relatively gender-neutral). 
+It is a homophone of and graphically similar to my legal name (骄, _Jiāo_, meaning "pride", relatively gender-neutral). 
 I often used cursive script (行书, _xíng shū_) or the Romanisation (Pinyin) to make them indistinguishable. 
 Furthermore, because the feminine name is much more popular than my legal name, 
 it is the first choice in many Chinese pinyin input methods. 
-#footnote[When typing in Chinese, we use a software called "input method." 
+#footnote[When typing in Chinese, we use software called an "input method." 
 It gives all possible Chinese characters based on their pinyin (Romanisation),
 and users choose the correct characters from them. It is a common thing to choose a wrong character, especially in informal situations.]
 Every time somebody typed my name as the feminine _Jiāo_, 
@@ -31,26 +31,25 @@ myself, and if discovered, I would blame the input method for suggesting the "wr
 Because I never corrected it, many personal friends who knew me in informal places (like in student clubs) thought it was my legal name. 
 Occasionally, some new members of the club would ask, "Is your name really the feminine _Jiāo_?" 
 and my old friends would argue with them, 
-"Why can't a boy be named the feminine _Jiāo_
-? It's such a cute name! That's a rude question."
+"Why can't a boy be named the feminine _Jiāo_? It's such a cute name! That's a rude question."
 I would pretend not to see the messages, secretly enjoying the protection from friends. 
 Some friends thought it was a nickname, which I also didn't correct.
 
 I was also delighted when friends described me as "quiet" and "virtuous" 
-(文静 _wén jìng_ and 贤惠 _xián huì_, both are traditionally "feminine" adjectives in Chinese) 
+(文静 _wén jìng_ and 贤惠 _xián huì_, both traditionally "feminine" adjectives in Chinese) 
 because I didn't talk much and cooked during parties, 
 as well as when my handmade hog plum (_Choerospondias axillaris_) bracelet was considered to be from a girl at a gift-exchange event. 
 
 Additionally, for private digital self-exploration, I secretly used deep learning-based image-to-image models to create some feminised photos of myself. In an artificial intelligence
-class, one homework was to determine the gender based on provided names. I changed
+class, one homework assignment was to determine the gender based on provided names. I changed
 all the people with the same name as me in the dataset to "female." 
 // I also scanned my ID card and graduation certificate, changed the sex marker, replaced the photo.
 // Since I remained in my undergraduate student club's group chat after graduation, one day I saw some new students joining the group. 
 // I told one of them that I was a girl and sent an AI-modified photo. They replied, "Wow, a pretty sis." I was incredibly delighted.
 
-During this time, I had wondered whether I was "transgender" and tried to understand This concept. 
+During this time, I had wondered whether I was "transgender" and tried to understand this concept. 
 However, I kept encountering intellectual barriers, such as: 
-What is gender identity? Where does it come from? What is its relationship to "gender" (in the sense as a social construct)?  
+What is gender identity? Where does it come from? What is its relationship to "gender" (in the sense of a social construct)?  
 If the term "gender" refers to a sociocultural category, then it is essentially an identification with a social construct. 
 This contradicts the so-called "innate, inherent feeling" @APA2015Guidelines@NHS2022Gender. 
 If it points to phenotypic sex, this contradicts the sex/gender distinction, 

@@ -2,7 +2,7 @@
 
 Nevertheless, my ethical stance, which I developed in middle school, was not directly from Kant, but from Victor Hugo.
 The aforementioned disputes with online "feminists" and nationalists can also be traced back to the same origin.
-In my middle school language arts (Chinese) class, I developed an ethical stance shaped by the works of Victor Hugo, which rejects collective guilt and emphasises individual responsibility. This stance can be traced to an article of him in our textbook, _Letter to Captain Butler on the Expedition to China_ (_L'Expédition de Chine. Au capitaine Butler_).#footnote[Originally published in _Le Monde diplomatique_: @hugo1861lettre[p:].] In this article, he wrote, "However, I protest, and I thank you for giving me this opportunity. The crimes of the rulers are not the fault of the ruled; governments are sometimes bandits, but the people never are". 
+In my middle school language arts (Chinese) class, I developed an ethical stance shaped by the works of Victor Hugo, which rejects collective guilt and emphasises individual responsibility. This stance can be traced to an article by him in our textbook, _Letter to Captain Butler on the Expedition to China_ (_L'Expédition de Chine. Au capitaine Butler_).#footnote[Originally published in _Le Monde diplomatique_: @hugo1861lettre[p:].] In this article, he wrote, "However, I protest, and I thank you for giving me this opportunity. The crimes of the rulers are not the fault of the ruled; governments are sometimes bandits, but the people never are". 
 
 However, another article, Hualing Nieh Engle (聂华苓)'s _Dear Papa and Mama_ (亲爱的爸爸妈妈) appeared in the same textbook,#footnote[Originally published in _People's Daily_: @Nieh1989Dear[p:].]
 which is about a memorial commemoration event of the Nazi massacre in Kragujevac, Yugoslavia. 
@@ -10,45 +10,45 @@ In the event, writers from all over the world discussed "War and Literature." Am
 "... I have a sense of guilt: I feel as if it was I who killed those children. We are simply beasts! 
 All concentration camps must be destroyed! I am very grateful that you allow me to be with you ..."
 
-I asked my language arts teacher, why do these two texts contradict each other? 
+I asked my language arts teacher why these two texts contradict each other. 
 If it is as Hugo says, what does the Nazi massacre in Kragujevac have to do with this writer? 
-My teacher said "it is normal for different writers to have different views on social issues. 
+My teacher said, "It is normal for different writers to have different views on social issues. 
 You can think about them, and then share your thoughts with me." 
 
 I stood firmly with Hugo: "The crimes of the rulers are not the fault of the ruled." 
-Because the Anglo-French invasion of China was not committed by Hugo, and he had no power to stop it.
+The Anglo-French invasion of China was not committed by Hugo, and he had no power to stop it.
 The Kragujevac massacre was also not committed by the German writer, and they also had no power to stop it. 
 So why should they bear responsibility for things they did not do and could not prevent? 
 Therefore, although making some seemingly "profound" reflections, they essentially still saw themself and the Nazis as "fellow Germans," sharing a transcendental guilt or sin. 
 A government is simply a legal entity responsible for administrative affairs, employed by the people to serve them. It does not represent a specific ethnic group, culture, or history. If a person did not directly support its crimes, why should they reflect on its actions? 
 
-This is why I oppose attacking all men or all Japaneses: 
+This is why I oppose attacking all men or all Japanese people: 
 an oppressive power (patriarchy/British and French army/Japanese army) committed evil in the name of a specific group (men/British and French people/Japanese people), 
 which does not grant the victims the right to indiscriminately attack the former group in return, 
 because this power clearly did not receive authorisation from all people in the group it claimed to represent.
 
 The subsequent developments of Chinese online "feminists" proved me completely right. 
-Their hatred of all males based on biological binary gender, 
+Their hatred of all males based on biological binary gender 
 rapidly developed into gender essentialism and anti-transgender ideology on the Chinese internet @Qiao2022@Ma2025Cyber@Wang2025@Yang02012023. #footnote[Ironically, just a few years ago, media outlets like the BBC were reporting attacks on Chinese online feminists as "mass misogyny" @Feng2021Yang. ]
 It is completely isomorphic with the statement "no innocent one under the atomic bomb." 
 The latter also misinterpreted anti-fascism into a form of extreme nationalism, 
-and denied the moral legitimacy of the Japanese anti-war activities, captives from Allies, and forced labourers from Korea, China, and Southeast Asia,
+and denied the moral legitimacy of the Japanese anti-war activists, captives from the Allies, and forced labourers from Korea, China, and Southeast Asia,
 who also died in the atomic bombings of Hiroshima and Nagasaki.
 
 From another perspective, if the same ethical stance is considered both masculine and feminine, it implies either that one of the two assertions is incorrect, or that men and women are not two distinct and exclusive categories, or that this entire classification is fictional. 
 
-This experience serves as a criticism of reason as a "hegemony" by post-structuralism and feminist philosophy of science @Irigaray1985Subject@Harding1986Science. 
-Because my reliance on reason is not "male privilege" (as accused by some online "feminists").
+This experience serves as a criticism of reason as a "hegemony" by post-structuralism and feminist philosophy of science @Irigaray1985Subject@Harding1986Science, 
+because my reliance on reason is not "male privilege" (as accused by some online "feminists").
 Actually, reason and objectivity are a long-standing tradition in feminism @Antony2018Mind. 
 // So their claim was not only a misinterpretation of my personal experience, but also a misinterpretation of feminism itself.
 
-Let us return to the aforementioned anecdotes of ancestral veneration. Conservatives often romanticise traditional clans and religions, praising them for fostering "communal cohesion" and providing "psychological solace." Yet, the warmth of these traditional communities are never unconditional. The cost is oppressing and marginalising minorities' rights and individual freedom. It is an airless, inescapable prison.
+Let us return to the aforementioned anecdotes of ancestral veneration. Conservatives often romanticise traditional clans and religions, praising them for fostering "communal cohesion" and providing "psychological solace." Yet, the warmth of these traditional communities is never unconditional. The cost is oppressing and marginalising minorities' rights and individual freedom. It is an airless, inescapable prison.
 
-Conversely, my experiences demonstrate that ignoring politics and traditional culture, analysing questions in a pure epistemological framework, and pointing out the logical fallacies and contradictions, 
+Conversely, my experiences demonstrate that ignoring politics and traditional culture, analysing questions in a pure epistemological framework, and pointing out the logical fallacies and contradictions 
 is not conservative or hegemonic, but is extremely radical, almost revolutionary. 
 The real world is chaotic and painful, filled with hypocrisy and lies, while 
 reason allowed me to re-establish my subjectivity in this chaotic world, exposing lies, biases, and unreasonable traditions. 
-When I think, I am no longer that pitiable child, who was bullied for their personalities and gender expression, and suffered from nightmares at night. I possess a power of justice that all evil persons cannote destroy.
+When I think, I am no longer that pitiable child, who was bullied for their personalities and gender expression, and suffered from nightmares at night. I possess a power of justice that no evil person can destroy.
 I remember very clearly when I was being bullied, how my heart raced, my legs trembled, and tears streamed down my face uncontrollably, 
 while I insisted on telling them, "You only hit me because your ideas are all unreasonable, because you can't win a debate." 
 Reason has never been masculine. It is intimately intertwined with the most feminine experience of my gender identity. 

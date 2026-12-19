@@ -12,7 +12,7 @@
     ),
   ),
   affiliations: (
-    (id: "affi1", name: "School of Biological Science, University of Reading, Whiteknights, Reading, RG6 6EX, United Kingdom"),
+    (id: "affi1", name: "School of Biological Sciences, University of Reading, Whiteknights, Reading, RG6 6EX, United Kingdom"),
   ),
   
   // abstract: [
@@ -70,7 +70,7 @@
 
 #include "chapters/dialogue-with-the-world.typ"
 
-= A standpoint against the standpoint epistemology
+= A standpoint against standpoint epistemology
 
 #include "chapters/dark-cloud.typ"
 
